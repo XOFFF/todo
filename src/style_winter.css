@@ -1,0 +1,59 @@
+:root {
+	--main-box-color: rgba(165, 221, 250, 0.72);
+	--main-box-back-color: rgba(125, 202, 241, 0.78);
+	--grey: #7b98a8;
+	--dark-grey: #294353;
+	--back-color: #f5fbff;
+	--task-color: rgba(255, 255, 255, 0.96);
+	--user-input-color: #294353;
+	--user-input-placeholder-color: #8ca8b8;
+	--user-input-back-color: rgba(255, 255, 255, 0.94);
+	--btn-edit-color: #79c7ef;
+	--btn-delete-color: #79c7ef;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	min-height: 100%;
+	overflow-x: hidden;
+}
+
+body {
+	background-color: #fbfdff;
+	background-image: url('images/winter_pattern.png');
+	background-repeat: repeat;
+	background-position: top center;
+	background-attachment: fixed;
+}
+
+.main-box {
+	background: rgba(255, 255, 255, 0.72);
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	box-shadow: 0 0 25px rgba(37, 91, 122, 0.2);
+}
+
+#user-input {
+	background: var(--user-input-back-color);
+	color: var(--user-input-color);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	box-shadow: 0 0 15px rgba(37, 91, 122, 0.16);
+}
+
+#user-input::placeholder {
+	color: var(--user-input-placeholder-color);
+}
+
+.tasks-list {
+	background: none;
+}
+
+.task {
+	background: var(--task-color);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+}
